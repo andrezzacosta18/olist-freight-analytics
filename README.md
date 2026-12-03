@@ -17,6 +17,7 @@ The project combines data preparation, statistical analysis, Machine Learning an
 ## Project Architecture
 
 <img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/946bb79e-d697-46ff-92d1-2537dd8fb399" />
+This architecture shows the end-to-end workflow of the project, from data extraction and preparation to statistical analysis, machine learning and Power BI dashboard development.
 
 ## Methodology
 

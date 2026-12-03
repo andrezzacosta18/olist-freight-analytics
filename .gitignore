@@ -1,0 +1,13 @@
+# Local R files
+.Rhistory
+.RData
+.Rproj.user/
+.Renviron
+.env
+.env.*
+# Data and generated outputs
+dados/
+resultados/
+modelos/
+*.rds
+*.RDS

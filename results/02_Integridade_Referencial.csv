@@ -1,0 +1,8 @@
+Origem,Destino,Chave_Origem,Chave_Destino,Total_Origem,Sem_Correspondencia,Percentual_Sem_Correspondencia
+Encomendas,Clientes,customer_id,customer_id,99441,0,0
+Itens,Encomendas,order_id,order_id,112650,0,0
+Itens,Produtos,product_id,product_id,112650,0,0
+Itens,Vendedores,seller_id,seller_id,112650,0,0
+Pagamentos,Encomendas,order_id,order_id,103886,0,0
+Avaliacoes,Encomendas,order_id,order_id,99224,0,0
+Produtos,Categorias,product_category_name,product_category_name,32951,623,1.89

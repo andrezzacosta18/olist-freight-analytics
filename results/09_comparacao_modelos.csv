@@ -1,0 +1,5 @@
+"Modelo","MAE","RMSE","R2"
+"Baseline",8.6,15.72,0
+"Regressao Linear",6.74,11.56,0.4595
+"Arvore de Decisao",6.7,11.75,0.4413
+"Random Forest",6.15,10.75,0.5322

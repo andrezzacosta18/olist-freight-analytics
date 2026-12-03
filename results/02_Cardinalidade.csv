@@ -1,0 +1,6 @@
+Tabela,Chave,Valores_Distintos,Chaves_Repetidas,Max_Registos_Por_Chave,Media_Registos_Por_Chave
+Clientes,customer_unique_id,96096,2997,17,1.03
+Itens,order_id,98666,9803,21,1.14
+Pagamentos,order_id,99440,2961,29,1.04
+Avaliacoes,order_id,98673,547,3,1.01
+Geolocalizacao,geolocation_zip_code_prefix,19015,17972,1146,52.6

@@ -1,0 +1,8 @@
+"","freight_value","price","product_weight_g","volume_cm3","product_length_cm","product_height_cm","product_width_cm"
+"freight_value",1,0.4342,0.4466,0.3686,0.2838,0.2824,0.2738
+"price",0.4342,1,0.514,0.389,0.2665,0.3268,0.2715
+"product_weight_g",0.4466,0.514,1,0.7677,0.6178,0.5328,0.6202
+"volume_cm3",0.3686,0.389,0.7677,1,0.7366,0.7669,0.7634
+"product_length_cm",0.2838,0.2665,0.6178,0.7366,1,0.2498,0.6308
+"product_height_cm",0.2824,0.3268,0.5328,0.7669,0.2498,1,0.3417
+"product_width_cm",0.2738,0.2715,0.6202,0.7634,0.6308,0.3417,1

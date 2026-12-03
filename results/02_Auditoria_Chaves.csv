@@ -1,0 +1,9 @@
+Tabela,Chave,Total_Registos,Chaves_Incompletas,Chaves_Distintas,Chaves_Duplicadas,Chave_Valida
+Clientes,customer_id,99441,0,99441,0,TRUE
+Encomendas,order_id,99441,0,99441,0,TRUE
+Produtos,product_id,32951,0,32951,0,TRUE
+Vendedores,seller_id,3095,0,3095,0,TRUE
+Itens,order_id + order_item_id,112650,0,112650,0,TRUE
+Pagamentos,order_id + payment_sequential,103886,0,103886,0,TRUE
+Avaliacoes,review_id,99224,0,98410,814,FALSE
+Categorias,product_category_name,71,0,71,0,TRUE
